@@ -8,7 +8,7 @@ import { CalendarDays, Clock, ArrowRight, Search } from "lucide-react";
 
 const TITLE = "SEO & GEO Blog — Guides, Checklists and AI Search Research | SEOAcademys";
 const DESC =
-  "Free SEO and GEO guides: rank tracking, site audit checklists, schema markup, Core Web Vitals, llms.txt and AI citation research. Updated for 2026.";
+  "Practical, source-linked guides to Google Search, AI Overviews, Search Console, GA4, international SEO, technical audits, and structured data.";
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({
@@ -19,12 +19,13 @@ export const Route = createFileRoute("/blog/")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://seoacademys.com/blog" },
+      { property: "og:url", content: "https://seoacademys.lovable.app/blog" },
+      { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESC },
     ],
-    links: [{ rel: "canonical", href: "https://seoacademys.com/blog" }],
+    links: [{ rel: "canonical", href: "https://seoacademys.lovable.app/blog" }],
     scripts: blogIndexJsonLd(BLOG_POSTS as unknown as BlogPostMeta[]).map((b) => ({
       type: "application/ld+json",
       children: JSON.stringify(b),
@@ -52,7 +53,7 @@ function BlogIndex() {
         p.description.toLowerCase().includes(needle) ||
         (p.category ?? "").toLowerCase().includes(needle);
       return catOk && qOk;
-    });
+    }).sort((a, b) => (b.dateModified ?? b.datePublished).localeCompare(a.dateModified ?? a.datePublished));
   }, [q, cat]);
 
   return (
@@ -60,15 +61,14 @@ function BlogIndex() {
       <header className="max-w-3xl mb-8">
         <p className="text-xs uppercase tracking-widest text-primary font-semibold mb-2">SEOAcademys Blog</p>
         <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">
-          SEO &amp; GEO Guides Built on 2.4M+ Real Website Audits
+          SEO &amp; GEO Guides with Sources and Practical Examples
         </h1>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Every guide below is written and reviewed by the{" "}
           <Link to="/blog/author/team" className="text-primary underline underline-offset-4">
             SEOAcademys editorial team
           </Link>{" "}
-          and grounded in data from our own audit database. No fabricated statistics, no recycled advice — and each guide links
-          to the free tool that performs the check for you.
+          and link to primary documentation where applicable. These guides distinguish measured search data from estimates and do not promise rankings or AI citations.
         </p>
       </header>
 
@@ -103,7 +103,7 @@ function BlogIndex() {
       </div>
 
       <p className="text-xs text-muted-foreground mb-4">
-        {posts.length} guide{posts.length === 1 ? "" : "s"} · Last Updated: June 2026
+        {posts.length} guide{posts.length === 1 ? "" : "s"} · Newest guides appear first
       </p>
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -118,13 +118,14 @@ function BlogIndex() {
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">{p.description}</p>
             <div className="mt-4 flex items-center gap-4 text-xs text-muted-foreground">
               <span className="inline-flex items-center gap-1">
-                <CalendarDays className="size-3.5" /> June 2026
+                <CalendarDays className="size-3.5" />
+                {new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: "UTC" }).format(new Date(p.dateModified ?? p.datePublished))}
               </span>
               <span className="inline-flex items-center gap-1">
                 <Clock className="size-3.5" /> {p.readingTime} min
               </span>
             </div>
-            <div className="mt-1 text-[11px] text-muted-foreground">Reviewed by SEOAcademys Editorial Team</div>
+            <div className="mt-1 text-[11px] text-muted-foreground">SEOAcademys editorial guide</div>
             <Link
               to="/blog/$slug"
               params={{ slug: p.slug }}

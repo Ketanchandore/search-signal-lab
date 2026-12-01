@@ -7,12 +7,14 @@ export const Route = createFileRoute("/learn")({
   head: () => ({
     meta: [
       { title: "Free GEO & AISO Learning Hub — SEOAcademys" },
-      { name: "description", content: "Everything you need to understand AI Search Optimization — no paid course required." },
+      { name: "description", content: "Learn SEO and generative search fundamentals with practical guides, Google documentation, and free page-level tools." },
       { property: "og:title", content: "Free GEO Learning Hub" },
-      { property: "og:description", content: "Learn Generative Engine Optimization for free." },
-      { property: "og:url", content: "/learn" },
+      { property: "og:description", content: "Learn SEO and generative search fundamentals with practical guides and primary documentation." },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://seoacademys.lovable.app/learn" },
+      { name: "twitter:card", content: "summary" },
     ],
-    links: [{ rel: "canonical", href: "/learn" }],
+    links: [{ rel: "canonical", href: "https://seoacademys.lovable.app/learn" }],
   }),
   component: LearnPage,
 });

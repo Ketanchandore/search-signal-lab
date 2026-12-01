@@ -117,6 +117,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "GEO explained: Generative Engine Optimization — how to optimize your website to be cited by ChatGPT, Gemini, Perplexity, Claude and DeepSeek in AI-generated answers.",
     h1: "What Is GEO? A Practical Guide to Generative Engine Optimization",
     datePublished: PUB,
+    dateModified: "2026-11-01",
     author: AUTHOR,
     category: "GEO",
     readingTime: 13,
@@ -131,7 +132,7 @@ export const BLOG_POSTS: BlogPost[] = [
           head: ["Factor", "Traditional SEO", "GEO"],
           rows: [
             ["Target", "Google's ranking algorithm", "AI language models and retrieval systems"],
-            ["Goal", "Rank in the top 10 organic results", "Be cited inside the generated answer"],
+          ["Goal", "Earn relevant visibility in search results", "Improve discoverability and measure citations where observable"],
             ["Useful foundation", "Crawlable pages, helpful content, and clear site structure", "The same foundations plus direct, verifiable answers"],
             ["Content format", "Long-form comprehensive pages", "Modular, directly answerable blocks"],
             ["Measurement", "Keyword position", "Citation rate and AI referral traffic"],
@@ -196,11 +197,16 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     faqs: [
       { q: "What does GEO stand for?", a: "GEO stands for Generative Engine Optimization — optimising content so AI answer engines such as ChatGPT, Gemini, Perplexity and Claude cite it in generated answers." },
-      { q: "Is GEO replacing SEO?", a: "No. GEO builds on SEO. Around 97% of AI Overview citations come from pages already ranking in the organic top 20, so traditional ranking remains the prerequisite." },
-      { q: "How long does GEO take to work?", a: "Typically two to eight weeks for citations to appear, which is much faster than the three to twelve months traditional ranking usually requires." },
-      { q: "Should I block GPTBot?", a: "Blocking GPTBot stops training crawls but does not stop ChatGPT Search, which uses OAI-SearchBot. Most publishers allow the citation bots and block the pure training bots." },
-      { q: "Does schema markup help with AI citation?", a: "Yes. Structured data removes ambiguity about what a page is about. FAQPage and Article markup in particular map directly onto the question-answer format AI systems generate." },
+      { q: "Is GEO replacing SEO?", a: "No. For Google AI Overviews and AI Mode, Google says the standard SEO fundamentals remain relevant and no special optimization is required. Other products have their own systems and guidance." },
+      { q: "How long does GEO take to work?", a: "There is no reliable timeline for a page to be cited by an AI product. Measure what each service actually reports and avoid promising a fixed period." },
+      { q: "Should I block an AI crawler?", a: "Decide by crawler purpose, provider documentation, licensing preferences, and your own content policy. Robots.txt is a request to compliant crawlers, not an access-control mechanism." },
+      { q: "Does schema markup guarantee AI citation?", a: "No. Structured data can clarify page meaning and may enable eligibility for supported search features, but it does not guarantee rankings, rich results, or citations." },
       { q: "How do I know if AI systems cite my site?", a: "Watch referral sources in GA4 for AI domains, monitor branded direct traffic, and query the AI engines directly with your target questions to see which sources they name." },
+    ],
+    sources: [
+      { label: "Google Search Central: AI features and your website", url: "https://developers.google.com/search/docs/appearance/ai-features" },
+      { label: "Google Search Central: helpful, reliable, people-first content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
+      { label: "Google Search Central: robots.txt guide", url: "https://developers.google.com/search/docs/crawling-indexing/robots/intro" },
     ],
   },
 
@@ -324,18 +330,19 @@ export const BLOG_POSTS: BlogPost[] = [
       "Learn what SEO is, how search engines work in 2026, E-E-A-T requirements, GEO strategy, and how to start ranking in Google and AI search today.",
     h1: "What Is SEO? The Complete 2026 Guide to Search Engine Optimization",
     datePublished: PUB,
+    dateModified: "2026-11-01",
     author: AUTHOR,
     category: "Fundamentals",
     readingTime: 10,
     intro: [
       "SEO, or search engine optimisation, is the practice of improving a website so that it appears for the queries its audience searches. It covers three areas: technical health, content relevance and authority.",
-      "In 2026 the definition has widened. Being found now means appearing in Google's organic results and being cited by AI answer engines. Both are earned with the same foundations.",
+      "Search behavior now includes traditional results and AI-assisted experiences. The shared starting point is still a page that people can access, understand, and use; each platform determines independently whether to show or cite it.",
     ],
     sections: [
       {
         h2: "How Do Search Engines Work?",
         body: [
-          "Search engines run four processes: crawling, indexing, ranking and presentation. A crawler discovers URLs, the indexer stores what it understood, the ranker orders candidates for a query, and the presentation layer decides what the user actually sees — ten blue links, a snippet, or an AI-generated answer.",
+          "Google describes Search in three stages: crawling, indexing, and serving results. A crawler discovers and fetches pages, systems analyze and store information, then Search selects results for a query. Not every page passes through every stage.",
           "SEO fails at whichever step breaks first. A brilliant page that is blocked in robots.txt never reaches step two.",
         ],
       },
@@ -352,7 +359,7 @@ export const BLOG_POSTS: BlogPost[] = [
         body: [
           "E-E-A-T stands for Experience, Expertise, Authoritativeness and Trust. It comes from Google's Search Quality Rater Guidelines and describes how human raters judge page quality.",
           "Practically, it means named authors with real credentials, first-hand experience visible in the writing, citations for claims, accurate contact information and content that is maintained rather than published and forgotten.",
-          "For pages that affect money, health or safety, weak E-E-A-T is the most common reason quality raters mark a page low.",
+          "For topics that can affect a person's health, finances, safety, or wellbeing, accuracy and trust deserve particular care. E-E-A-T is a quality concept in Google's guidance, not a standalone score to add to a page.",
         ],
       },
       {
@@ -368,8 +375,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         h2: "How Long Does SEO Take?",
         body: [
-          "Technical fixes can change results within days. New content on a new domain typically needs three to six months before it stabilises, and competitive commercial queries often take a year.",
-          "AI citation moves faster: well-structured, well-sourced pages are commonly quoted within two to eight weeks of publication.",
+          "There is no fixed time for SEO changes to affect results. Crawling, indexing, and serving depend on many systems and signals, and Google does not guarantee that any page will be crawled, indexed, or served.",
         ],
       },
     ],
@@ -380,10 +386,15 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     faqs: [
       { q: "What does SEO stand for?", a: "SEO stands for search engine optimisation: improving a website so it appears prominently in search results for relevant queries." },
-      { q: "Is SEO still worth it in 2026?", a: "Yes. AI answers are built from indexed web pages, and roughly 97% of AI citations come from pages ranking in the organic top 20, so SEO is now the entry requirement for AI visibility too." },
+      { q: "Is SEO still relevant for Google AI features?", a: "Yes. Google says its AI features use Search systems and that standard SEO best practices remain relevant, with no additional technical requirements or special optimization needed." },
       { q: "Can I do SEO myself?", a: "Yes. Technical checks, on-page optimisation and content improvement are all learnable, and free tools cover the measurement side completely." },
       { q: "How much does SEO cost?", a: "The work costs time rather than software. Tooling can be free; agency retainers typically range from a few hundred to several thousand dollars a month." },
       { q: "What is the difference between SEO and SEM?", a: "SEO earns unpaid visibility in organic results. SEM buys visibility through paid search ads. They target the same result page through different mechanisms." },
+    ],
+    sources: [
+      { label: "Google Search Central: how Search works", url: "https://developers.google.com/search/docs/fundamentals/how-search-works" },
+      { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
+      { label: "Google Search Central: helpful, reliable, people-first content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
     ],
   },
 
@@ -470,20 +481,21 @@ export const BLOG_POSTS: BlogPost[] = [
       "Complete schema markup guide for 2026. JSON-LD implementation, the schema types that generate rich results, validation, and AI citation benefits — with free schema tools.",
     h1: "Schema Markup for SEO in 2026: The Complete JSON-LD & Rich Results Guide",
     datePublished: PUB,
+    dateModified: "2026-11-01",
     author: AUTHOR,
     category: "Structured Data",
     readingTime: 10,
     intro: [
-      "Schema markup is structured data added to a page that tells search engines exactly what the content is, using the shared vocabulary at schema.org. Google's recommended format is JSON-LD placed in the head of the document.",
-      "Schema does not directly raise rankings. It raises comprehension — and comprehension is what earns rich results in Google and citations in AI answers.",
+      "Structured data is machine-readable information that describes page content using a shared vocabulary such as Schema.org. Google supports several formats and says JSON-LD is generally the easiest format to implement and maintain.",
+      "Structured data can help systems understand a page and may make it eligible for certain search features. Correct markup does not guarantee a rich result, ranking increase, or AI citation.",
     ],
     sections: [
       {
         h2: "Which Schema Types Actually Produce Rich Results?",
         list: [
-          "Article and NewsArticle — headline, date and author in news surfaces",
-          "FAQPage — expandable question and answer blocks, and the most AI-extractable format",
-          "Product with Offer and AggregateRating — price, availability and stars",
+          "Article and NewsArticle — describe editorial content; feature eligibility depends on the applicable policies",
+          "FAQPage — describe visible questions and answers; Google limits FAQ rich results to eligible authoritative government and health sites",
+          "Product with Offer and AggregateRating — describe supported product and offer information when accurate",
           "Recipe — cook time, ratings and image carousels",
           "Event — dates, venue and ticket links",
           "BreadcrumbList — path display instead of a raw URL",
@@ -504,11 +516,10 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        h2: "Why Does Schema Matter for AI Citation?",
+        h2: "How Structured Data Helps Search Systems",
         body: [
-          "AI retrieval systems must decide what a page is about before deciding whether to quote it. JSON-LD answers that question explicitly instead of forcing inference from HTML.",
-          "FAQPage markup is the highest-value format for GEO because its question-answer pairs match the shape of generated answers almost exactly.",
-          "Across 2.4 million audited pages, about 64% carry no structured data at all — which makes correct markup a straightforward competitive advantage.",
+          "Structured data provides explicit clues about what a page contains. It should match the visible content and the page's actual purpose. Use Google's feature-specific documentation to determine whether a particular type can make a page eligible for a rich result.",
+          "Do not add markup just because a type sounds relevant to AI. A schema.org type does not establish that Google supports a rich result for it, nor does it prove that an AI product will cite the page.",
         ],
       },
       {
@@ -530,11 +541,17 @@ export const BLOG_POSTS: BlogPost[] = [
       { slug: "breadcrumb-schema", anchor: "breadcrumb schema generator" },
     ],
     faqs: [
-      { q: "Does schema markup improve rankings?", a: "Not directly. It improves how accurately search engines understand a page, which produces rich results and higher click-through rates — and those indirectly help performance." },
+      { q: "Does schema markup improve rankings?", a: "Google says structured data can help pages become eligible for supported search features, but it does not guarantee a rich result or change how a page ranks in web search." },
       { q: "JSON-LD, Microdata or RDFa?", a: "Use JSON-LD. Google explicitly recommends it, and it keeps structured data separate from the HTML so template changes cannot break it." },
       { q: "Where should JSON-LD be placed?", a: "In the head of the document is preferred, though Google can also read it from the body. Consistency across templates matters more than exact placement." },
-      { q: "Can incorrect schema hurt my site?", a: "Yes. Markup describing content that is not on the page is a structured data policy violation and can trigger a manual action removing all rich results." },
+      { q: "Can incorrect schema hurt my site?", a: "Misleading or policy-violating structured data can make pages ineligible for rich results and may lead to a structured data manual action. Markup should accurately reflect visible content." },
       { q: "How many schema types can one page have?", a: "As many as genuinely apply. Link them in one @graph block — for example Article plus BreadcrumbList plus FAQPage on a guide." },
+    ],
+    sources: [
+      { label: "Google Search Central: structured data introduction", url: "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" },
+      { label: "Google Search Central: general structured data guidelines", url: "https://developers.google.com/search/docs/appearance/structured-data/sd-policies" },
+      { label: "Google Search Central: FAQ structured data eligibility", url: "https://developers.google.com/search/docs/appearance/structured-data/faqpage" },
+      { label: "Schema.org: getting started", url: "https://schema.org/docs/gs.html" },
     ],
   },
 

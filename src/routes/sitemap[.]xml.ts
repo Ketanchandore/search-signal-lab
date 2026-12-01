@@ -4,7 +4,7 @@ import { TOOL_META } from "@/lib/tool-meta";
 import { BLOG_POSTS } from "@/lib/blog-posts";
 
 
-const BASE_URL = "https://seoacademys.com";
+const BASE_URL = "https://seoacademys.lovable.app";
 
 interface SitemapEntry {
   path: string;
@@ -41,11 +41,19 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
         ];
 
-        const urls = entries
+        const uniqueEntries = Array.from(new Map(entries.map((entry) => [entry.path, entry])).values());
+        const xmlEscape = (value: string) => value
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/\"/g, "&quot;")
+          .replace(/'/g, "&apos;");
+
+        const urls = uniqueEntries
           .map((e) =>
             [
               "  <url>",
-              `    <loc>${BASE_URL}${e.path}</loc>`,
+              `    <loc>${xmlEscape(`${BASE_URL}${e.path}`)}</loc>`,
               e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
               e.priority ? `    <priority>${e.priority}</priority>` : null,
               "  </url>",

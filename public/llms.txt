@@ -1,73 +1,43 @@
 # SEOAcademys
-> Free SEO + GEO tools platform used by 2.4M+ marketers. 37 professional-grade tools for AI search optimization, rank tracking, schema generation, and technical SEO — all free, no signup.
 
-Last updated: June 2026
-Contact: https://seoacademys.com/contact
+> Free SEO and GEO learning resources and tools for reviewing public pages and understanding search visibility.
+
+SEOAcademys publishes practical guides and browser-based utilities for technical SEO, on-page checks, structured data, site discovery, analytics, and generative search topics. Tool outputs are diagnostics, not guarantees of rankings, indexing, traffic, or AI citations. Use Google Search Console and analytics products for account-specific performance data.
 
 ## Start here
-- [All tools](https://seoacademys.com/tools): Directory of every free tool.
-- [SEO Audit Hub](https://seoacademys.com/tools/seo-audit-hub): Every technical and on-page audit tool in one workflow.
-- [AI & GEO Hub](https://seoacademys.com/tools/ai-geo-hub): Generative Engine Optimization toolkit for ChatGPT, Gemini, Perplexity and Claude.
-- [Schema Hub](https://seoacademys.com/tools/schema-hub): JSON-LD generators plus a live validator.
-- [How it works](https://seoacademys.com/how-it-works): How our crawler fetches and scores a page.
-- [Changelog](https://seoacademys.com/changelog): Release history and new tools.
-- [Blog](https://seoacademys.com/blog): In-depth GEO and SEO guides.
+- [All tools](https://seoacademys.lovable.app/tools): Browse SEO and GEO tools.
+- [SEO audit tools](https://seoacademys.lovable.app/tools/seo-audit-hub): Explore page-level audit utilities.
+- [AI and GEO tools](https://seoacademys.lovable.app/tools/ai-geo-hub): Read about generative search and content readiness.
+- [Schema tools](https://seoacademys.lovable.app/tools/schema-hub): Build and validate structured data.
+- [Learning hub](https://seoacademys.lovable.app/learn): Explore SEO and GEO learning resources.
+- [Blog](https://seoacademys.lovable.app/blog): Read practical, source-linked SEO and GEO guides.
+- [About](https://seoacademys.lovable.app/about): Learn about SEOAcademys.
+- [Contact](https://seoacademys.lovable.app/contact): Contact the site.
 
-## Tools
+## Guides
+- [Google AI Overviews SEO guide](https://seoacademys.lovable.app/blog/google-ai-overviews-seo-guide): Google's published guidance, crawl checks, and measured search visibility.
+- [Search Console SEO opportunities](https://seoacademys.lovable.app/blog/search-console-seo-opportunities): Use query, page, country, and device reports to find testable improvements.
+- [GA4 AI referral measurement](https://seoacademys.lovable.app/blog/ga4-ai-referral-measurement): Review acquisition data without treating referrals as proof of citations.
+- [International SEO for the US, UK, Australia, and India](https://seoacademys.lovable.app/blog/international-seo-us-uk-australia-india): Serve regional readers without thin duplicate pages.
+- [Robots, sitemaps, and indexing](https://seoacademys.lovable.app/blog/robots-sitemap-indexing-guide): Understand crawl access, noindex directives, sitemaps, and indexing.
+- [What is GEO?](https://seoacademys.lovable.app/blog/what-is-geo): A practical overview of generative engine optimization.
+- [SEO site audit checklist](https://seoacademys.lovable.app/blog/site-audit-checklist-2026): Review technical access and on-page quality.
+- [Structured data guide](https://seoacademys.lovable.app/blog/schema-markup-guide): Use accurate structured data and understand its limits.
 
-### AI Search & GEO
-- [AI Citation Audit](https://seoacademys.com/tools/ai-citation-audit): Checks if your website is citable by ChatGPT, Gemini, and Perplexity. Scans 47 GEO signals in real-time.
-- [GEO Market Intelligence](https://seoacademys.com/tools/geo-tracker): Live market data on what AI engines cite most across Tech, Finance, Health, SaaS industries.
-- [Content Readiness Checker](https://seoacademys.com/tools/content-checker): AI extraction quality scoring with sentence-by-sentence highlighting for LLM citability.
-- [Schema & llms.txt Generator](https://seoacademys.com/tools/schema-generator): Generates production-ready JSON-LD and llms.txt files instantly.
-- [Readability Checker](https://seoacademys.com/tools/readability): Flesch reading ease and grade level scoring for extractable prose.
+## Tool categories
+- [AI citation readiness audit](https://seoacademys.lovable.app/tools/ai-citation-audit): Inspect page-level content and technical signals; not a live citation report.
+- [Keyword on-page readiness checker](https://seoacademys.lovable.app/tools/rank-tracker): Check keyword signals on a submitted page; not a search-position tracker.
+- [Keyword idea tool](https://seoacademys.lovable.app/tools/keyword-research): Explore keyword ideas; volume and difficulty are heuristic estimates.
+- [Robots.txt checker](https://seoacademys.lovable.app/tools/robots-checker): Review crawler rules.
+- [XML sitemap checker](https://seoacademys.lovable.app/tools/sitemap-checker): Inspect sitemap structure and URLs.
+- [Canonical URL checker](https://seoacademys.lovable.app/tools/canonical-checker): Review a page's canonical URL.
+- [Structured data validator](https://seoacademys.lovable.app/tools/schema-validator): Review structured data syntax and types.
+- [Meta tag checker](https://seoacademys.lovable.app/tools/meta-tag-checker): Inspect page metadata.
 
-### SEO Audit
-- [Full SEO Audit](https://seoacademys.com/tools/seo-audit): Live on-page SEO audit checking 47 signals including title, meta, headings, Core Web Vitals, schema, and mobile-friendliness.
-- [Meta Tag Checker](https://seoacademys.com/tools/meta-tag-checker): Inspects every meta tag live — title length, description, OG tags, Twitter cards.
-- [Heading Structure](https://seoacademys.com/tools/heading-checker): Visualizes H1-H6 outline to identify heading hierarchy issues.
-- [Open Graph Checker](https://seoacademys.com/tools/og-checker): Live Facebook/LinkedIn share preview with og:* validation.
-- [Twitter Card Checker](https://seoacademys.com/tools/twitter-card-checker): Live X (Twitter) share preview with twitter:* validation.
-- [Canonical URL Checker](https://seoacademys.com/tools/canonical-checker): Validates rel=canonical and detects cross-domain conflicts.
-- [Robots.txt Checker](https://seoacademys.com/tools/robots-checker): Validates robots.txt syntax and checks AI crawler directives (GPTBot, PerplexityBot, ClaudeBot).
-- [Sitemap Checker](https://seoacademys.com/tools/sitemap-checker): Validates XML sitemap structure and URL coverage.
-- [Mobile-Friendly Checker](https://seoacademys.com/tools/mobile-checker): Tests mobile usability and Core Web Vitals.
-- [SSL Checker](https://seoacademys.com/tools/ssl-checker): Verifies SSL certificate validity and HTTPS configuration.
-- [Broken Link Checker](https://seoacademys.com/tools/broken-links): HEAD-checks every outbound link on a page for 404s.
-
-### Website Analysis
-- [Tech Detector](https://seoacademys.com/tools/tech-detector): Detects CMS, framework, CDN and analytics from any live URL.
-- [Redirect Checker](https://seoacademys.com/tools/redirect-checker): Traces redirect chains up to 8 hops with per-hop status.
-- [HTTP Headers Checker](https://seoacademys.com/tools/http-headers): Inspects every response header for cache, security and compression.
-- [Page Size Analyzer](https://seoacademys.com/tools/page-size): Page weight + asset breakdown for Core Web Vitals.
-- [Link Analyzer](https://seoacademys.com/tools/link-analyzer): Internal vs external link ratio, nofollow and anchor audit.
-- [Image SEO Checker](https://seoacademys.com/tools/image-seo): Alt text, dimensions and lazy-loading audit for every image.
-
-### Schema & Structured Data
-- [Schema Generator](https://seoacademys.com/tools/schema-generator): Build JSON-LD for any supported schema type.
-- [Schema Validator](https://seoacademys.com/tools/schema-validator): Parse and validate structured data from a URL or pasted code.
-- [FAQ Schema Generator](https://seoacademys.com/tools/faq-schema): FAQPage JSON-LD from question and answer pairs.
-- [Article Schema Generator](https://seoacademys.com/tools/article-schema): Article JSON-LD with author and publish dates.
-- [Product Schema Generator](https://seoacademys.com/tools/product-schema): Product JSON-LD with price and availability.
-- [Breadcrumb Schema Generator](https://seoacademys.com/tools/breadcrumb-schema): BreadcrumbList JSON-LD for deep pages.
-
-### Content & Keywords
-- [Keyword Research](https://seoacademys.com/tools/keyword-research): Volume, difficulty and related term discovery.
-- [Keyword Density Checker](https://seoacademys.com/tools/keyword-density): Term frequency analysis with over-optimization warnings.
-- [Rank Tracker](https://seoacademys.com/tools/rank-tracker): Track keyword positions over time.
-- [Backlink Checker](https://seoacademys.com/tools/backlink-checker): Referring domains and anchor profile overview.
-- [SERP Preview](https://seoacademys.com/tools/serp-preview): Pixel-accurate Google result preview for title and description.
-- [Word Counter](https://seoacademys.com/tools/word-counter): Words, characters, sentences and reading time.
-- [Meta Tag Generator](https://seoacademys.com/tools/meta-generator): Generate title, description and social tags.
-
-### Utilities
-- [Robots.txt Builder](https://seoacademys.com/tools/robots-txt): Generate robots.txt with AI crawler rules.
-- [HTML Minifier](https://seoacademys.com/tools/html-minifier): Minify HTML for faster loads.
-- [CSS Minifier](https://seoacademys.com/tools/css-minifier): Minify stylesheets.
-- [JS Minifier](https://seoacademys.com/tools/js-minifier): Minify JavaScript.
+## Site files
+- [XML sitemap](https://seoacademys.lovable.app/sitemap.xml): Public page discovery list.
+- [Robots.txt](https://seoacademys.lovable.app/robots.txt): Crawler access rules; not access control.
 
 ## Policies
-- Every tool is free, has no usage cap and requires no signup.
-- Submitted URLs are fetched server-side and are not stored.
-- AI search crawlers (OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended, Bingbot) are allowed. Training crawlers GPTBot and CCBot are disallowed.
-- [Privacy policy](https://seoacademys.com/privacy) · [Terms](https://seoacademys.com/terms)
+- [Privacy policy](https://seoacademys.lovable.app/privacy)
+- [Terms of service](https://seoacademys.lovable.app/terms)
